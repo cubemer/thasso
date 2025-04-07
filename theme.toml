@@ -1,0 +1,18 @@
+name = 'thasso'
+license = 'blessing'
+licenselink = 'https://git.sr.ht/~jmcz/thasso/LICENSE'
+description = 'minimal theme designed for personal blogs'
+
+homepage = 'https://git.sr.ht/~jmcz/thasso'
+
+demosite = 'https://thasso.netlify.app/'
+
+# Taxonomy terms
+tags = ['blog', 'personal']
+features = ['simple', 'lightweight', 'css3']
+
+# If the theme has a single author
+[author]
+  name = 'jmcz'
+  homepage = 'https://jmcz.page'
+

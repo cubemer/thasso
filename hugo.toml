@@ -1,0 +1,23 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-US'
+title = 'thasso'
+
+summaryLength = 1
+[markup]
+  [markup.highlight]
+    style = 'xcode-dark'
+
+[[menus.main]]
+name = 'home'
+pageRef = '/'
+weight = 10
+
+[[menus.main]]
+name = 'posts'
+pageRef = '/posts'
+weight = 20
+
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = "0.116.0"
