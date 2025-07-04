@@ -6,7 +6,7 @@ to clone this repo to the `/themes` directory of your site run this:
 
 ```
 git init
-git submodule add https://git.sr.ht/~jmcz/thasso.git themes/thasso
+git submodule add git@git.sr.ht:~jmcz/thasso themes/thasso
 echo "theme = 'thasso'" >> hugo.toml
 ```
 

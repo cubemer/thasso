@@ -1,5 +1,5 @@
 body {
-  background-color: #E5E5E5;
+  background-color: #F7F5F4;
   color: #111;
   line-height: 1.5;
   margin: 0 auto;
@@ -71,4 +71,8 @@ footer div p:last-child {
     
 article {
     margin-top: 3rem;
+}
+
+time {
+    text-transform: lowercase;
 }
