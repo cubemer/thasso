@@ -63,6 +63,7 @@ footer div {
     display: flex;
     flex: 1;
     justify-content: right;
+    font-size: 0.8rem
 }
 
 footer div p:last-child {
