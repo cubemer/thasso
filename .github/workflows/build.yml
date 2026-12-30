@@ -1,0 +1,25 @@
+name: build
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  example-site:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        hugo: ["0.158.0", "0.173.1"] # oldest supported, and current
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: thasso
+      - name: Install Hugo
+        run: |
+          curl -fsSL -o hugo.deb "https://github.com/gohugoio/hugo/releases/download/v${{ matrix.hugo }}/hugo_${{ matrix.hugo }}_linux-amd64.deb"
+          sudo dpkg -i hugo.deb
+      - name: Build the example site
+        run: hugo --source thasso/exampleSite --themesDir ../.. --panicOnWarning

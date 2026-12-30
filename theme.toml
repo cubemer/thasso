@@ -1,9 +1,9 @@
 name = 'thasso'
 license = 'blessing'
-licenselink = 'https://git.sr.ht/~jmcz/thasso/LICENSE'
+licenselink = 'https://github.com/cubemer/thasso/blob/HEAD/LICENSE'
 description = 'minimal theme designed for personal blogs'
 
-homepage = 'https://git.sr.ht/~jmcz/thasso'
+homepage = 'https://github.com/cubemer/thasso'
 
 demosite = 'https://thasso.netlify.app/'
 
