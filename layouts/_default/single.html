@@ -5,6 +5,12 @@
   {{ $dateHuman := .Date | time.Format ":date_long" }}
   <time datetime="{{ $dateMachine }}">{{ $dateHuman }}</time>
 
+  {{ with .GetTerms "tags" }}
+    <p class="tags">
+      {{ range . }}<a href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>{{ end }}
+    </p>
+  {{ end }}
+
   <article>
     {{ .Content }}
   </article>
