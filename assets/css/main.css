@@ -87,3 +87,25 @@ time {
     line-height: 1.8;
     margin-left: 1rem;
 }
+
+/* lists inside a post read as normal lists. the flex rules above are for post lists */
+article ul {
+    display: block;
+    padding-left: 1.5rem;
+    list-style: disc;
+}
+
+article ul li {
+    display: list-item;
+}
+
+/* long code scrolls inside its own box instead of stretching the page */
+pre {
+    overflow-x: auto;
+    padding: 0.75rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
