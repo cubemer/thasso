@@ -1,2 +1,5 @@
-<h1>{{ site.Title }}</h1>
-{{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+{{- $tag := cond .IsHome "h1" "p" }}
+<div class="wrap">
+  {{ printf "<%s class=\"site-title\">" $tag | safeHTML }}<a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>{{ printf "</%s>" $tag | safeHTML }}
+  {{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+</div>
