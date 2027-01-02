@@ -2,9 +2,7 @@
 
 A small [Hugo](https://gohugo.io) theme for personal blogs. One short stylesheet, two fonts, no framework.
 
-[Demo](https://thasso.netlify.app) · in use at [jmcz.page](https://jmcz.page)
-
-![A thasso home page: a deep blue banner with the title and two menu links, above post previews on a warm off-white background](images/screenshot.png)
+[Demo](https://thasso.netlify.app) - in use at [jmcz.page](https://jmcz.page)
 
 ## Install
 
