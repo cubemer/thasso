@@ -7,6 +7,10 @@ summaryLength = 1
 [markup.highlight]
 style = "xcode-dark"
 
+# the example post has a verse block, which is raw HTML
+[markup.goldmark.renderer]
+unsafe = true
+
 [params]
 author = "demo"
 description = "thasso theme demo"

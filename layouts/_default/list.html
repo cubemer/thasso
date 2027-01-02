@@ -1,12 +1,15 @@
 {{ define "main" }}
   <h1>{{ .Title }}</h1>
   {{ .Content }}
-  <ul>
-  {{ range .RegularPages }}
-  <li>
-    <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
-    <time>{{ time.Format "2006-01-02" .Date }}</time>
-  </li>
+  {{ range .RegularPages.GroupByDate "2006" }}
+    {{ if ne .Key "0001" }}<h2 class="year">{{ .Key }}</h2>{{ end }}
+    <ul class="posts">
+      {{ range .Pages }}
+        <li>
+          {{ if not .Date.IsZero }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "Jan 2" }}</time>{{ end }}
+          <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+        </li>
+      {{ end }}
+    </ul>
   {{ end }}
-  </ul>
 {{ end }}
